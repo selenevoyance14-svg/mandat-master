@@ -1,0 +1,52 @@
+[
+  {
+    "slug": "choisir-secteur-immobilier-perimetre-service",
+    "title": "Choisir un secteur immobilier réaliste",
+    "category": "prospection"
+  },
+  {
+    "slug": "annonce-vues-contacts-visites-diagnostic",
+    "title": "Annonce immobilière : des vues aux visites",
+    "category": "marketing"
+  },
+  {
+    "slug": "temps-passe-dossier-immobilier-tableau",
+    "title": "Mesurer le temps passé sur un dossier immobilier",
+    "category": "carriere"
+  },
+  {
+    "slug": "registre-cles-immobilier-remise-retour",
+    "title": "Clés immobilières : suivre les remises et les retours",
+    "category": "carriere"
+  },
+  {
+    "slug": "visite-immeuble-observations-parties-communes",
+    "title": "Visite d’immeuble : noter les observations utiles",
+    "category": "estimation"
+  },
+  {
+    "slug": "criteres-acquereur-matrice-compromis",
+    "title": "Critères acquéreur : construire une matrice de choix",
+    "category": "estimation"
+  },
+  {
+    "slug": "tester-crm-immobilier-semaine-grille",
+    "title": "Tester un CRM immobilier avec un vrai scénario",
+    "category": "carriere"
+  },
+  {
+    "slug": "visite-immobiliere-sans-reseau-mobile",
+    "title": "Visite sans réseau mobile : préparer le nécessaire",
+    "category": "carriere"
+  },
+  {
+    "slug": "photographe-immobilier-comparer-devis",
+    "title": "Photographe immobilier : comparer deux devis",
+    "category": "marketing"
+  },
+  {
+    "slug": "bilan-trimestriel-agent-actions-decisions",
+    "title": "Bilan trimestriel : choisir les actions à poursuivre",
+    "category": "carriere"
+  }
+]
